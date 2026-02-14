@@ -1,0 +1,591 @@
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Vitality Path | Premium Physiotherapy Clinic</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,400&amp;family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,700&amp;family=Alex+Brush&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        lime: "#A4C639", 
+                        darkLime: "#8BA630",
+                        forest: "#002D04", 
+                        sage: "#DCE6D5", 
+                        seafoam: "#66A182",
+                        amber: "#D4A373",
+                        white: "#FFFFFF",
+                        glass: "rgba(255, 255, 255, 0.15)", 
+                    },
+                    fontFamily: {
+                        "sans": ["DM Sans", "sans-serif"],
+                        "serif": ["Cormorant Garamond", "serif"],
+                        "script": ["Alex Brush", "cursive"],
+                    },
+                    backgroundImage: {
+                        'paper-texture': "url('data:image/svg+xml,%3Csvg width=\\'100\\' height=\\'100\\' viewBox=\\'0 0 100 100\\' xmlns=\\'http://www.w3.org/2000/svg\\'%3E%3Cfilter id=\\'noise\\' x=\\'0\\' y=\\'0\\'%3E%3CfeTurbulence type=\\'fractalNoise\\' baseFrequency=\\'0.8\\' numOctaves=\\'3\\' stitchTiles=\\'stitch\\'/%3E%3C/filter%3E%3Crect width=\\'100\\' height=\\'100\\' filter=\\'url(%23noise)\\' opacity=\\'0.08\\'/%3E%3C/svg%3E')",
+                    },
+                    boxShadow: {
+                        'flat': '0 0 0 0 rgba(0,0,0,0)',
+                        'sharp': '6px 6px 0px 0px #002D04', 
+                        'sharp-sm': '3px 3px 0px 0px #002D04',
+                        'sharp-lime': '6px 6px 0px 0px #A4C639',
+                        'glow': '0 0 40px -10px rgba(164, 198, 57, 0.3)',
+                    },
+                    borderRadius: {
+                        '4xl': '2rem',
+                        '5xl': '3rem',
+                    }
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        @layer base {
+            body {
+                @apply bg-sage text-forest;
+                background-image: theme('backgroundImage.paper-texture');
+                background-attachment: fixed;
+            }
+            h1, h2, h3, h4, h5, h6 {
+                @apply font-bold text-forest;
+            }
+        }
+        @layer utilities {
+            .nav-link {
+                @apply text-white font-medium uppercase tracking-wider hover:text-lime px-4 py-3 transition-colors duration-300;
+            }
+            .shape-arch {
+                border-radius: 200px 200px 0 0;
+            }
+            .no-scrollbar::-webkit-scrollbar {
+                display: none;
+            }
+            .no-scrollbar {
+                -ms-overflow-style: none;
+                scrollbar-width: none;
+            }
+            .botanical-art {
+                filter: invert(1) brightness(2);
+                opacity: 0.6;
+            }
+            .mobile-menu.mobile-menu-open {
+                opacity: 1;
+                pointer-events: auto;
+            }
+        }
+    </style>
+</head>
+<body class="font-sans antialiased overflow-x-hidden selection:bg-lime selection:text-forest">
+<header class="fixed top-2 sm:top-4 z-50 w-[calc(100%-1rem)] sm:w-[calc(100%-2rem)] max-w-7xl left-1/2 -translate-x-1/2 bg-white transition-all duration-300 shadow-xl rounded-full border border-forest/5">
+<div class="mx-auto flex h-16 sm:h-20 items-center justify-between px-4 sm:px-6 md:px-8">
+<div class="flex items-center gap-2 sm:gap-3 group cursor-pointer shrink-0"><div class="relative flex size-10 sm:size-12 items-center justify-center border-2 border-forest rounded-full bg-forest text-white">
+<span class="material-symbols-outlined text-xl sm:text-2xl font-bold">spa</span>
+</div>
+<div class="flex flex-col">
+<span class="text-lg sm:text-2xl font-bold tracking-tight text-forest font-sans uppercase leading-none">Vitality</span>
+<span class="text-xs sm:text-sm font-bold tracking-[0.2em] text-seafoam uppercase leading-none">Path</span>
+</div></div>
+<nav class="hidden md:flex items-center gap-2"><a class="text-forest font-black uppercase tracking-wider text-xs px-4 py-2 hover:text-seafoam transition-colors" href="#">Home</a>
+<a class="text-forest font-bold uppercase tracking-wider text-xs px-4 py-2 hover:text-seafoam transition-colors" href="#services">Services</a>
+<a class="text-forest font-bold uppercase tracking-wider text-xs px-4 py-2 hover:text-seafoam transition-colors" href="#">About Us</a>
+<a class="text-forest font-bold uppercase tracking-wider text-xs px-4 py-2 hover:text-seafoam transition-colors" href="#">Pages</a>
+<a class="text-forest font-bold uppercase tracking-wider text-xs px-4 py-2 hover:text-seafoam transition-colors" href="#">Shop</a>
+<a class="text-forest font-bold uppercase tracking-wider text-xs px-4 py-2 hover:text-seafoam transition-colors" href="#journal">Blog</a>
+<a class="text-forest font-bold uppercase tracking-wider text-xs px-4 py-2 hover:text-seafoam transition-colors" href="#contact">Contact</a></nav>
+<div class="flex items-center gap-2 sm:gap-4">
+<a class="hidden sm:flex items-center justify-center h-9 sm:h-10 px-4 sm:px-6 bg-seafoam text-white text-xs font-bold uppercase tracking-widest transition-all hover:bg-forest rounded-full" href="#booking-form">Make Appointment</a>
+<button type="button" id="menu-toggle" class="md:hidden flex items-center justify-center w-10 h-10 rounded-full border-2 border-forest/20 text-forest hover:bg-forest hover:text-white transition-all aria-label="Open menu">
+<span class="material-symbols-outlined text-2xl" id="menu-icon">menu</span>
+</button>
+</div>
+</div>
+<div id="mobile-menu" class="mobile-menu md:hidden absolute top-full left-2 right-2 mt-2 py-4 px-4 bg-white rounded-3xl shadow-2xl border border-forest/10 opacity-0 pointer-events-none transition-all duration-300">
+<nav class="flex flex-col gap-1">
+<a class="text-forest font-black uppercase tracking-wider text-sm py-3 px-4 rounded-xl hover:bg-sage hover:text-seafoam transition-colors" href="#">Home</a>
+<a class="text-forest font-bold uppercase tracking-wider text-sm py-3 px-4 rounded-xl hover:bg-sage hover:text-seafoam transition-colors" href="#services">Services</a>
+<a class="text-forest font-bold uppercase tracking-wider text-sm py-3 px-4 rounded-xl hover:bg-sage hover:text-seafoam transition-colors" href="#">About Us</a>
+<a class="text-forest font-bold uppercase tracking-wider text-sm py-3 px-4 rounded-xl hover:bg-sage hover:text-seafoam transition-colors" href="#">Pages</a>
+<a class="text-forest font-bold uppercase tracking-wider text-sm py-3 px-4 rounded-xl hover:bg-sage hover:text-seafoam transition-colors" href="#">Shop</a>
+<a class="text-forest font-bold uppercase tracking-wider text-sm py-3 px-4 rounded-xl hover:bg-sage hover:text-seafoam transition-colors" href="#journal">Blog</a>
+<a class="text-forest font-bold uppercase tracking-wider text-sm py-3 px-4 rounded-xl hover:bg-sage hover:text-seafoam transition-colors" href="#contact">Contact</a>
+</nav>
+<a class="mt-3 flex sm:hidden items-center justify-center h-11 px-6 bg-seafoam text-white text-xs font-bold uppercase tracking-widest rounded-xl hover:bg-forest transition-all" href="#booking-form">Make Appointment</a>
+</div>
+</header>
+<section class="relative min-h-screen flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Serene Clinic Environment" class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1542273917363-3b1817f69a2d?q=80&amp;w=2074&amp;auto=format&amp;fit=crop"/>
+<div class="absolute inset-0 bg-forest/40 backdrop-blur-[2px]"></div>
+<div class="absolute inset-0 bg-gradient-to-r from-forest/80 via-forest/40 to-transparent"></div>
+</div>
+<div class="relative z-20 mx-auto max-w-7xl px-4 sm:px-6 grid lg:grid-cols-2 gap-10 sm:gap-12 md:gap-16 items-center pt-28 sm:pt-32 md:pt-24 pb-12 sm:pb-16">
+<div class="text-left text-white order-2 lg:order-1">
+<div class="inline-block bg-lime/20 backdrop-blur-md border border-lime/30 px-3 sm:px-4 py-1.5 rounded-full mb-5 sm:mb-8">
+<span class="text-[10px] sm:text-xs font-bold uppercase tracking-[0.25em] sm:tracking-[0.3em] text-lime">Boutique Physiotherapy</span>
+</div>
+<h1 class="text-4xl sm:text-5xl md:text-7xl font-sans font-normal leading-[1.15] mb-4 sm:mb-6">Begin Your <br/>
+<span class="font-script text-lime block mt-1 sm:mt-2 text-5xl sm:text-6xl md:text-8xl normal-case">Inner Recovery Journey</span></h1>
+<p class="text-base sm:text-lg md:text-xl text-white/90 max-w-xl mb-6 sm:mb-10 leading-relaxed font-medium">
+            Restore your body's natural harmony through expert-led physical therapy in a space designed for total rejuvenation.
+        </p>
+<div class="flex items-center gap-4 sm:gap-6 opacity-80 flex-wrap">
+<div class="flex -space-x-3">
+<img alt="User" class="w-9 h-9 sm:w-10 sm:h-10 rounded-full border-2 border-white/50 object-cover" src="https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?q=80&amp;w=1527&amp;auto=format&amp;fit=crop"/>
+<img alt="User" class="w-9 h-9 sm:w-10 sm:h-10 rounded-full border-2 border-white/50 object-cover" src="https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?q=80&amp;w=1527&amp;auto=format&amp;fit=crop"/>
+</div>
+<p class="text-[10px] sm:text-xs font-bold uppercase tracking-widest text-white/70">Trusted by 1,200+ Patients</p>
+</div>
+</div>
+<div class="relative order-1 lg:order-2 w-full max-w-md mx-auto lg:max-w-none">
+<div class="bg-white/10 backdrop-blur-xl border border-white/20 p-5 sm:p-6 md:p-10 rounded-2xl sm:rounded-[2.5rem] shadow-2xl" id="booking-form">
+<h3 class="text-xl sm:text-2xl font-serif italic text-white mb-4 sm:mb-6">Book Your Session</h3>
+<form class="space-y-3 sm:space-y-4">
+<div>
+<label class="block text-xs font-bold uppercase tracking-wider text-lime mb-2" for="name">Full Name</label>
+<input class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white placeholder-white/30 focus:outline-none focus:ring-2 focus:ring-lime/50 transition-all" id="name" placeholder="Enter your name" type="text"/>
+</div>
+<div>
+<label class="block text-xs font-bold uppercase tracking-wider text-lime mb-2" for="phone">Phone Number</label>
+<input class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white placeholder-white/30 focus:outline-none focus:ring-2 focus:ring-lime/50 transition-all" id="phone" placeholder="(555) 000-0000" type="tel"/>
+</div>
+<div>
+<label class="block text-xs font-bold uppercase tracking-wider text-lime mb-2" for="service">Select Service</label>
+<select class="w-full bg-forest border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:ring-2 focus:ring-lime/50 transition-all select-none appearance-none" id="service">
+<option>Orthopedic Care</option>
+<option>Sports Recovery</option>
+<option>Neurological Rehab</option>
+<option>Pediatric Therapy</option>
+</select>
+</div>
+<button class="w-full h-14 bg-lime text-forest font-bold uppercase tracking-widest text-sm rounded-xl hover:bg-white transition-all mt-4 bg-seafoam text-white" type="submit">
+                        Request Appointment
+                    </button>
+</form>
+</div>
+</div>
+</div>
+</section>
+<div class="relative max-w-5xl mx-auto -mt-6 sm:-mt-10 mb-20 sm:mb-24 md:mb-32 z-30 px-4 sm:px-6">
+<div class="bg-white border-2 border-forest p-5 sm:p-6 md:p-8 flex flex-col md:flex-row items-center gap-5 sm:gap-6 md:gap-8 relative overflow-hidden shadow-sharp rounded-2xl sm:rounded-[32px]">
+<div class="bg-forest p-4 sm:p-5 md:p-6 shrink-0 text-lime border-2 border-forest rounded-2xl sm:rounded-3xl">
+<span class="material-symbols-outlined text-3xl sm:text-4xl">lightbulb</span>
+</div>
+<div class="relative z-10 text-center md:text-left">
+<h4 class="font-bold uppercase tracking-widest text-xs sm:text-sm text-seafoam mb-2">Did You Know?</h4>
+<p class="text-base sm:text-lg text-forest font-medium leading-relaxed">Movement is medicine. Gentle, guided activity can reduce recovery time by up to <span class="bg-lime/20 px-2 text-forest font-bold rounded-lg border border-lime/30">30%</span> compared to complete rest.</p>
+</div>
+</div>
+</div>
+<section class="relative py-16 sm:py-20 md:py-24 bg-sage/20" id="services">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+<div class="text-center max-w-2xl mx-auto mb-10 sm:mb-14 md:mb-16">
+<span class="bg-lime/20 border border-lime text-forest font-bold uppercase tracking-widest text-xs mb-4 inline-block px-3 py-1 rounded-full">Our Expertise</span>
+<h2 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-forest mt-2 mb-4 sm:mb-6 font-serif italic">Bloom With Our Services</h2>
+<p class="text-forest/70 text-base sm:text-lg font-medium px-2">Comprehensive care tailored to your specific stage of life and recovery.</p>
+</div>
+</div>
+<div class="sticky top-20 sm:top-24 z-40 bg-white/80 backdrop-blur-md border-y border-forest/10 py-3 sm:py-4 mb-12 sm:mb-16 md:mb-20 shadow-sm">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 flex justify-center">
+<nav class="flex gap-2 sm:gap-4 md:gap-8 overflow-x-auto no-scrollbar py-2 justify-start md:justify-center">
+<a class="text-forest font-black uppercase tracking-wider text-xs px-4 py-2 hover:text-seafoam transition-colors" href="#orthopedic">Orthopedic</a>
+<a class="text-forest font-bold uppercase tracking-wider text-xs px-4 py-2 hover:text-seafoam transition-colors" href="#sports">Sports</a>
+<a class="text-forest font-bold uppercase tracking-wider text-xs px-4 py-2 hover:text-seafoam transition-colors" href="#neurological">Neurological</a>
+<a class="text-forest font-bold uppercase tracking-wider text-xs px-4 py-2 hover:text-seafoam transition-colors" href="#pediatric">Pediatric</a>
+</nav>
+</div>
+</div>
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-20 sm:space-y-24 md:space-y-32">
+<div class="scroll-mt-28 sm:scroll-mt-36 md:scroll-mt-48 grid lg:grid-cols-2 gap-10 sm:gap-12 md:gap-16 items-center" id="orthopedic">
+<div class="relative group order-2 lg:order-1">
+<div class="absolute -inset-2 sm:-inset-4 bg-seafoam/10 rounded-3xl sm:rounded-5xl rotate-3 group-hover:rotate-6 transition-transform duration-500"></div>
+<img alt="Orthopedic" class="relative rounded-3xl sm:rounded-5xl shadow-xl w-full aspect-[4/3] object-cover z-10" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmM6vJbOVljNe8ImuH6Mt7nLdEXowsfKuxy-Ued0sWHrf3k5JSVupKi8O4N71dbNrcW0G6bpzM9hD9a1wCvq-_XxXZX_NRp8jf0hxFB6LaK7WrDO7OVXiD_z2lLNhCQztz5OdQQEl3l66PVxeOFst3iOH3W6CdYvpu8Pjq32wPHCZ5FQjzsjwgP_q3hB668s9ljcSYRsqoYgKOaJcwWU_hQ1_sy6KOI1tAM5gvfhBWgdVN3JuHRkT5OEXEkrMTQ5p5W6PGtBbYMKaS"/>
+</div>
+<div class="order-1 lg:order-2">
+<div class="flex items-center gap-3 mb-4 sm:mb-6">
+<span class="p-2.5 sm:p-3 rounded-full bg-seafoam text-white shadow-sm">
+<span class="material-symbols-outlined text-xl sm:text-2xl">orthopedics</span>
+</span>
+<h3 class="text-2xl sm:text-3xl md:text-4xl font-serif italic text-forest">Orthopedic Care</h3>
+</div>
+<p class="text-base sm:text-lg text-forest/80 mb-6 sm:mb-10 leading-relaxed font-medium">Restoring the structural integrity of your body through advanced manual techniques and strength conditioning.</p>
+<div class="grid sm:grid-cols-2 gap-4 sm:gap-6 md:gap-8 mb-6 sm:mb-10">
+<div class="bg-white p-6 rounded-3xl shadow-sm border border-forest/5">
+<h4 class="font-bold text-seafoam uppercase tracking-wider text-xs mb-4 border-b border-seafoam/10 pb-2">Common Symptoms</h4>
+<ul class="space-y-3">
+<li class="flex items-start gap-2 text-sm text-forest/80 font-medium">
+<span class="material-symbols-outlined text-seafoam text-base">check_circle</span> Back &amp; Neck Pain
+                            </li>
+<li class="flex items-start gap-2 text-sm text-forest/80 font-medium">
+<span class="material-symbols-outlined text-seafoam text-base">check_circle</span> Arthritis
+                            </li>
+<li class="flex items-start gap-2 text-sm text-forest/80 font-medium">
+<span class="material-symbols-outlined text-seafoam text-base">check_circle</span> Joint Stiffness
+                            </li>
+</ul>
+</div>
+<div class="bg-forest/5 p-6 rounded-3xl border border-forest/5">
+<h4 class="font-bold text-forest uppercase tracking-wider text-xs mb-4 border-b border-forest/10 pb-2">Our Approach</h4>
+<ul class="space-y-3">
+<li class="flex items-start gap-2 text-sm text-forest/80 font-medium">
+<span class="material-symbols-outlined text-forest text-base">spa</span> Manual Therapy
+                            </li>
+<li class="flex items-start gap-2 text-sm text-forest/80 font-medium">
+<span class="material-symbols-outlined text-forest text-base">spa</span> Joint Mobilization
+                            </li>
+<li class="flex items-start gap-2 text-sm text-forest/80 font-medium">
+<span class="material-symbols-outlined text-forest text-base">spa</span> Posture Correction
+                            </li>
+</ul>
+</div>
+</div>
+<a class="inline-flex items-center justify-center px-8 py-4 bg-seafoam text-white font-bold uppercase tracking-widest rounded-full hover:bg-forest transition-all shadow-lg" href="#booking-form">
+                    Book Specialized Session
+                </a>
+</div>
+</div>
+</div>
+</section>
+<section class="bg-forest py-16 sm:py-20 md:py-24 relative overflow-hidden" id="journey">
+<div class="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2MCIgaGVpZ2h0PSI2MCIgdmlld0JveD0iMCAwIDYwIDYwIiBmaWxsPSJub25lIj48ZyBvcGFjaXR5PSIwLjA1Ij48cGF0aCBkPSJNMzAgMEw2MCAzMEwzMCA2MEwwIDMwTDMwIDBaIiBmaWxsPSIjRkNGRkZGIi8+PC9nPjwvc3ZnPg==')] opacity-5 bg-cover bg-center"></div>
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-10 sm:gap-12 md:gap-16 items-center relative z-10">
+<div class="relative min-h-[320px] sm:min-h-[400px] md:min-h-[480px] lg:h-[600px] rounded-2xl sm:rounded-3xl md:rounded-[4rem] overflow-hidden border-2 sm:border-4 border-white/10 shadow-2xl bg-sage/10 backdrop-blur-sm group order-2 lg:order-1">
+<img alt="Therapy Session" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAuXHBjeyNYTrP-qPuDU-zhb0jdL5DHij1wBDrHe7iW7-JbszNbooy2kJrr6K7lHz9wISN1VReKtO2ygCUZ7K71_SIAYqQjronKxfRO38wILL8GAo2vkLW6Cx6VTONnQDnC1uJ4r8Gt0qsSyj9y1LkrGzJbEfHPu1aFz4D1HQYrfShKSQmPG63hhbBOhVyT8tVbt_J9h-sS9O2d7hRht9nruzbRJKAiwUgxfXsr0hrahzcEhJxeeU_LJM1_jUsptz--Xo2CwICSFADs"/>
+<div class="absolute bottom-4 left-4 right-4 sm:bottom-6 sm:left-6 sm:right-6 md:bottom-10 md:left-10 md:right-10 bg-white/95 backdrop-blur p-4 sm:p-5 md:p-6 rounded-2xl sm:rounded-3xl border border-forest/10 shadow-lg z-20">
+<div class="flex items-center gap-3 sm:gap-4">
+<div class="size-10 sm:size-12 rounded-full bg-seafoam flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-white text-xl sm:text-2xl">verified</span>
+</div>
+<div class="min-w-0">
+<p class="text-forest font-bold text-base sm:text-lg">Proven Methodology</p>
+<p class="text-xs sm:text-sm text-forest/70">Evidence-based recovery tracks</p>
+</div>
+</div>
+</div>
+</div>
+<div class="pl-0 lg:pl-10 order-1 lg:order-2">
+<span class="text-lime font-bold tracking-widest uppercase text-xs sm:text-sm mb-3 sm:mb-4 block">Process</span>
+<h2 class="text-3xl sm:text-4xl md:text-5xl font-serif italic text-white mb-8 sm:mb-12 leading-tight">Your Journey from <br/><span class="text-lime not-italic">Pain-to-Peace</span></h2>
+<div class="space-y-6 sm:space-y-8 md:space-y-10 relative">
+<div class="absolute left-[18px] sm:left-[22px] top-2 bottom-2 sm:top-4 sm:bottom-4 w-0.5 bg-white/10 rounded-full"></div>
+<div class="relative flex gap-4 sm:gap-6 md:gap-8 group">
+<div class="relative z-10 shrink-0 size-10 sm:size-12 rounded-full bg-white border-2 sm:border-4 border-forest flex items-center justify-center text-forest font-bold text-lg sm:text-xl">1</div>
+<div class="min-w-0">
+<h3 class="text-xl sm:text-2xl font-bold text-white mb-1 sm:mb-2 group-hover:text-lime transition-colors">Assessment</h3>
+<p class="text-white/70 leading-relaxed font-medium text-sm sm:text-base max-w-md">Detailed breakdown of your injury history, biomechanics, and personal goals.</p>
+</div>
+</div>
+<div class="relative flex gap-4 sm:gap-6 md:gap-8 group">
+<div class="relative z-10 shrink-0 size-10 sm:size-12 rounded-full bg-forest border-2 border-white/20 flex items-center justify-center text-white font-bold text-lg sm:text-xl">2</div>
+<div class="min-w-0">
+<h3 class="text-xl sm:text-2xl font-bold text-white mb-1 sm:mb-2 group-hover:text-lime transition-colors">Hands-On Therapy</h3>
+<p class="text-white/70 leading-relaxed font-medium text-sm sm:text-base max-w-md">Targeted manual techniques to reduce pain, improve mobility, and restore function.</p>
+</div>
+</div>
+<div class="relative flex gap-4 sm:gap-6 md:gap-8 group">
+<div class="relative z-10 shrink-0 size-10 sm:size-12 rounded-full bg-forest border-2 border-white/20 flex items-center justify-center text-white font-bold text-lg sm:text-xl">3</div>
+<div class="min-w-0">
+<h3 class="text-xl sm:text-2xl font-bold text-white mb-1 sm:mb-2 group-hover:text-lime transition-colors">Progress Tracking</h3>
+<p class="text-white/70 leading-relaxed font-medium text-sm sm:text-base max-w-md">Data-driven milestones to ensure you're healing on schedule.</p>
+</div>
+</div>
+<div class="relative flex gap-4 sm:gap-6 md:gap-8 group">
+<div class="relative z-10 shrink-0 size-10 sm:size-12 rounded-full bg-forest border-2 border-white/20 flex items-center justify-center text-white font-bold text-lg sm:text-xl">4</div>
+<div class="min-w-0">
+<h3 class="text-2xl font-bold text-white mb-2 group-hover:text-lime transition-colors">Recovery &amp; Bloom</h3>
+<p class="text-white/70 leading-relaxed font-medium text-sm sm:text-base max-w-md">Return to full activity with a resilient body and the knowledge to stay healthy.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-16 sm:py-20 md:py-24 relative z-20" id="journal">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-8 sm:mb-12 gap-4 sm:gap-6">
+<div class="max-w-2xl">
+<span class="bg-seafoam/10 border border-seafoam px-3 py-1 text-seafoam font-bold uppercase tracking-widest text-xs mb-4 inline-block rounded-full">Insights &amp; Wellness</span>
+<h2 class="text-3xl sm:text-4xl md:text-5xl font-serif italic text-forest mt-2">Latest from the Journal</h2>
+</div>
+<a class="inline-flex items-center gap-2 text-forest font-bold uppercase tracking-wider text-sm hover:text-seafoam transition-colors" href="#">View All Articles <span class="material-symbols-outlined text-seafoam">arrow_forward</span></a>
+</div>
+<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6 md:gap-8">
+<article class="bg-white rounded-2xl sm:rounded-[3rem] p-3 sm:p-4 pb-6 sm:pb-8 flex flex-col h-full shadow-lg hover:shadow-2xl transition-all duration-500 group cursor-pointer border border-forest/5">
+<div class="relative h-48 sm:h-56 md:h-64 w-full overflow-hidden rounded-2xl sm:rounded-[2.5rem] mb-4 sm:mb-6">
+<img alt="Blog 1" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA8B38hAT3LniIquL3qrTveLQOjVScNnL77hz826aNs0p3EQC7yy1R67mWC_3c_5dHW3fLQDh3brOIuh7CmzmRUnoPBTc0-Ko66LpL7Hrm50exLFNjW19Q2DJXx6N1aJY-MtF-FYJ6PVJEuSczzMU1Dzb7t2NIwOkzrFRQTSbDfJ8yzNGMeyn0afa5GCSyHbE7S50QvHYK0BeFbrtpEJ1TTb-LR9gOgqKW2o-0MxueUyPZzJf30C1_dnJrgXEPRGh7oX2UQGFXg6lJj"/>
+<div class="absolute top-4 left-4 bg-amber text-white font-bold text-xs uppercase tracking-wider px-4 py-2 rounded-full shadow-sm">
+                        Recovery Tips
+                    </div>
+</div>
+<div class="px-4 flex-1 flex flex-col">
+<h3 class="font-serif font-bold text-2xl text-forest mb-3 leading-tight group-hover:text-seafoam transition-colors">
+                        5 Exercises to Relieve Desk-Job Back Pain
+                    </h3>
+<p class="text-forest/60 text-sm leading-relaxed mb-6 line-clamp-2">
+                        Simple movements you can do right at your desk to alleviate tension and improve posture.
+                    </p>
+<div class="mt-auto flex items-center text-seafoam font-bold uppercase tracking-wider text-xs gap-2 group-hover:gap-4 transition-all">
+                        Read More 
+                        <span class="material-symbols-outlined text-lg">arrow_forward</span>
+</div>
+</div>
+</article>
+<article class="bg-white rounded-2xl sm:rounded-[3rem] p-3 sm:p-4 pb-6 sm:pb-8 flex flex-col h-full shadow-lg hover:shadow-2xl transition-all duration-500 group cursor-pointer border border-forest/5">
+<div class="relative h-48 sm:h-56 md:h-64 w-full overflow-hidden rounded-2xl sm:rounded-[2.5rem] mb-4 sm:mb-6">
+<img alt="Blog 2" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJhSpLZfG69BMjEzWXgmSO0fIZ_tCv7pdDK2neDn5_dxgSLCS5vO9Ij1dGAP2W7xjba7UX2DQETI72vEvzxJ9pkPq-hjyjsLA7uUdXjlJj8VsA57sIjWAEx5_WHFMD7-7UgD0InOd82n57b9KMDhlKbEMDwsPXS-NNK4qhdxL6BcZNO-cPdNMXcsBH9UzW1RkEfxlcmxi039albjc6v8KKMQUNSyMdvNqBgSvhwwZABq4QFMP3uTioesQTEgCwOVgZfIlKkLt0M3Lp"/>
+<div class="absolute top-4 left-4 bg-amber text-white font-bold text-xs uppercase tracking-wider px-4 py-2 rounded-full shadow-sm">
+                        Mindset
+                    </div>
+</div>
+<div class="px-4 flex-1 flex flex-col">
+<h3 class="font-serif font-bold text-2xl text-forest mb-3 leading-tight group-hover:text-seafoam transition-colors">
+                        The Psychology of Pain
+                    </h3>
+<p class="text-forest/60 text-sm leading-relaxed mb-6 line-clamp-2">
+                        Explore the fascinating connection between your brain and physical sensations.
+                    </p>
+<div class="mt-auto flex items-center text-seafoam font-bold uppercase tracking-wider text-xs gap-2 group-hover:gap-4 transition-all">
+                        Read More 
+                        <span class="material-symbols-outlined text-lg">arrow_forward</span>
+</div>
+</div>
+</article>
+<article class="bg-white rounded-2xl sm:rounded-[3rem] p-3 sm:p-4 pb-6 sm:pb-8 flex flex-col h-full shadow-lg hover:shadow-2xl transition-all duration-500 group cursor-pointer border border-forest/5">
+<div class="relative h-48 sm:h-56 md:h-64 w-full overflow-hidden rounded-2xl sm:rounded-[2.5rem] mb-4 sm:mb-6">
+<img alt="Blog 3" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAuXHBjeyNYTrP-qPuDU-zhb0jdL5DHij1wBDrHe7iW7-JbszNbooy2kJrr6K7lHz9wISN1VReKtO2ygCUZ7K71_SIAYqQjronKxfRO38wILL8GAo2vkLW6Cx6VTONnQDnC1uJ4r8Gt0qsSyj9y1LkrGzJbEfHPu1aFz4D1HQYrfShKSQmPG63hhbBOhVyT8tVbt_J9h-sS9O2d7hRht9nruzbRJKAiwUgxfXsr0hrahzcEhJxeeU_LJM1_jUsptz--Xo2CwICSFADs"/>
+<div class="absolute top-4 left-4 bg-amber text-white font-bold text-xs uppercase tracking-wider px-4 py-2 rounded-full shadow-sm">
+                        Nutrition
+                    </div>
+</div>
+<div class="px-4 flex-1 flex flex-col">
+<h3 class="font-serif font-bold text-2xl text-forest mb-3 leading-tight group-hover:text-seafoam transition-colors">
+                        Anti-Inflammatory Foods
+                    </h3>
+<p class="text-forest/60 text-sm leading-relaxed mb-6 line-clamp-2">
+                        A guide to nutrition that supports tissue repair and reduces inflammation naturally.
+                    </p>
+<div class="mt-auto flex items-center text-seafoam font-bold uppercase tracking-wider text-xs gap-2 group-hover:gap-4 transition-all">
+                        Read More 
+                        <span class="material-symbols-outlined text-lg">arrow_forward</span>
+</div>
+</div>
+</article>
+</div>
+</div>
+</section>
+<section class="py-16 sm:py-20 md:py-24 relative overflow-hidden" id="testimonials">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 relative z-10">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-10 sm:mb-16 gap-6 sm:gap-8">
+<div class="max-w-2xl">
+<span class="bg-lime/20 border border-lime px-3 py-1 text-forest font-bold uppercase tracking-widest text-xs mb-4 inline-block rounded-full">Success Stories</span>
+<h2 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-serif italic text-forest mt-2">Real Transformations</h2>
+<p class="text-forest/70 text-base sm:text-lg font-medium border-l-4 border-seafoam pl-4 mt-4 sm:mt-6">Hear from patients who have walked the path to recovery.</p>
+</div>
+<div class="flex gap-3 sm:gap-4 shrink-0">
+<button class="w-12 h-12 sm:w-14 sm:h-14 rounded-full border border-forest/20 flex items-center justify-center hover:bg-forest hover:text-white transition-all bg-white" aria-label="Previous testimonial">
+<span class="material-symbols-outlined text-xl sm:text-2xl">arrow_back</span>
+</button>
+<button class="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-seafoam text-white flex items-center justify-center hover:bg-forest transition-all shadow-lg" aria-label="Next testimonial">
+<span class="material-symbols-outlined text-xl sm:text-2xl">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="flex overflow-x-auto gap-4 sm:gap-6 md:gap-8 pb-8 sm:pb-12 snap-x snap-mandatory no-scrollbar -mx-4 sm:-mx-6 px-4 sm:px-6 lg:mx-0 lg:px-0">
+<div class="min-w-[280px] sm:min-w-[320px] md:min-w-[450px] snap-center bg-white border border-forest/5 p-5 sm:p-7 md:p-10 rounded-2xl sm:rounded-3xl md:rounded-[4rem] shadow-xl flex flex-col relative group">
+<div class="flex items-center gap-4 sm:gap-5 mb-5 sm:mb-8">
+<div class="relative w-14 h-14 sm:w-16 sm:h-16 rounded-full p-1 border-2 border-seafoam shadow-sm">
+<img alt="James R." class="w-full h-full rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5ZCevtNNTZCHVhC88hP8Y3KUMrJzlSGalWN75be9_XboR-mWEdpxLgn0NSwyKpYD0vVT78O8nZocVFQtW7z72VXhiYuPqz0FZ1cGZiCCvenkBgugfKoWDTwKYwakka4nQGbfXMs-CVROoPQqa9TtrPuTLlrzw__W5eF-C48623m_MUgKe7ZFSrjr0Txp71QVdevTei10F_HIHUHjwSEywFMIpurKYXpTxUmRgj0kJ38_2vH_3mwGxAzVzf3SyexT9lBzD6c_mdHV7"/>
+</div>
+<div>
+<h4 class="font-bold text-forest text-xl">James R.</h4>
+<div class="flex text-amber mt-1">
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1">star</span>
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1">star</span>
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1">star</span>
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1">star</span>
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1">star</span>
+</div>
+</div>
+</div>
+<blockquote class="font-serif text-lg sm:text-xl md:text-2xl text-forest/80 leading-relaxed italic">
+                    "The care I received for my back pain was life-changing. I am finally back to my daily runs without any discomfort."
+                </blockquote>
+</div>
+<div class="min-w-[280px] sm:min-w-[320px] md:min-w-[450px] snap-center bg-white border border-forest/5 p-5 sm:p-7 md:p-10 rounded-2xl sm:rounded-3xl md:rounded-[4rem] shadow-xl flex flex-col relative group">
+<div class="flex items-center gap-4 sm:gap-5 mb-5 sm:mb-8">
+<div class="relative w-14 h-14 sm:w-16 sm:h-16 rounded-full p-1 border-2 border-seafoam shadow-sm">
+<img alt="Elena M." class="w-full h-full rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5ZCevtNNTZCHVhC88hP8Y3KUMrJzlSGalWN75be9_XboR-mWEdpxLgn0NSwyKpYD0vVT78O8nZocVFQtW7z72VXhiYuPqz0FZ1cGZiCCvenkBgugfKoWDTwKYwakka4nQGbfXMs-CVROoPQqa9TtrPuTLlrzw__W5eF-C48623m_MUgKe7ZFSrjr0Txp71QVdevTei10F_HIHUHjwSEywFMIpurKYXpTxUmRgj0kJ38_2vH_3mwGxAzVzf3SyexT9lBzD6c_mdHV7"/>
+</div>
+<div>
+<h4 class="font-bold text-forest text-xl">Elena M.</h4>
+<div class="flex text-amber mt-1">
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1">star</span>
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1">star</span>
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1">star</span>
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1">star</span>
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1">star</span>
+</div>
+</div>
+</div>
+<blockquote class="font-serif text-lg sm:text-xl md:text-2xl text-forest/80 leading-relaxed italic">
+                    "After my surgery, I wasn't sure I'd play tennis again. The personalized rehab plan gave me my confidence back."
+                </blockquote>
+</div>
+<div class="min-w-[280px] sm:min-w-[320px] md:min-w-[450px] snap-center bg-white border border-forest/5 p-5 sm:p-7 md:p-10 rounded-2xl sm:rounded-3xl md:rounded-[4rem] shadow-xl flex flex-col relative group">
+<div class="flex items-center gap-4 sm:gap-5 mb-5 sm:mb-8">
+<div class="relative w-14 h-14 sm:w-16 sm:h-16 rounded-full p-1 border-2 border-seafoam shadow-sm">
+<img alt="David K." class="w-full h-full rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD_JfxnUTxS996Y5F8wO8-dk_fSCKHC5UfLsIJyGMAB9Lk3DcKmrHFrSFG3vWqAro4yEwpYrN0oNt2PMJkVjMr9krFgJfW5k1ijqPtLepW0WpL0nk8cWzL9NicOG2K3KLIu2ufiCdbzXYqjMKb1-_HN38tWPfzhCMotrqKi_pCcgije0gtkTOL3-iqE0sfNhAHTHsR7QpcEHpDn4fRCFLnrqxsHEtRiRDxbH1zUhFFaXNlCMOS-i5ccFa8rzZGqNSKp-p-UUWOCOqrV"/>
+</div>
+<div>
+<h4 class="font-bold text-forest text-xl">David K.</h4>
+<div class="flex text-amber mt-1">
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1">star</span>
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1">star</span>
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1">star</span>
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1">star</span>
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1">star_half</span>
+</div>
+</div>
+</div>
+<blockquote class="font-serif text-lg sm:text-xl md:text-2xl text-forest/80 leading-relaxed italic">
+                    "A truly holistic approach. They didn't just treat the symptom, they helped me understand my body's needs."
+                </blockquote>
+</div>
+</div>
+</div>
+</section>
+<section class="py-16 sm:py-20 md:py-24 relative" id="faq">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+<div class="grid lg:grid-cols-3 gap-8 sm:gap-12 md:gap-16">
+<div class="lg:col-span-1 bg-forest p-6 sm:p-8 md:p-10 h-fit rounded-2xl sm:rounded-3xl shadow-2xl relative overflow-hidden">
+<div class="absolute top-0 right-0 p-4 opacity-10">
+<span class="material-symbols-outlined text-9xl text-white">spa</span>
+</div>
+<h2 class="text-2xl sm:text-3xl md:text-4xl font-serif italic text-white mb-4 sm:mb-6 leading-tight">Patient <br/><span class="text-lime not-italic">Knowledge</span><br/> Base</h2>
+<p class="text-white/70 mb-6 sm:mb-8 font-medium text-base sm:text-lg">Answers to common questions about your journey to recovery.</p>
+<button class="w-full py-4 flex justify-center items-center gap-2 bg-seafoam text-white font-bold hover:bg-white hover:text-forest transition-all uppercase tracking-widest text-sm rounded-full">
+                    Contact Support <span class="material-symbols-outlined text-base">arrow_forward</span>
+</button>
+</div>
+<div class="lg:col-span-2 space-y-4 sm:space-y-6">
+<div class="flex flex-wrap gap-2 sm:gap-3 mb-6 sm:mb-8">
+<button class="px-4 sm:px-6 py-2 rounded-full bg-seafoam text-white font-bold text-sm shadow-md">General</button>
+<button class="px-6 py-2 rounded-full border border-forest/10 bg-white text-forest font-bold hover:bg-seafoam/10 transition-all">Tele-Rehabilitation</button>
+<button class="px-6 py-2 rounded-full border border-forest/10 bg-white text-forest font-bold hover:bg-seafoam/10 transition-all">Home Care</button>
+</div>
+<div class="group bg-white border border-forest/5 p-4 sm:p-5 md:p-6 hover:shadow-xl transition-all duration-300 cursor-pointer rounded-xl sm:rounded-[2rem]">
+<h3 class="font-bold text-base sm:text-lg md:text-xl text-forest mb-2 sm:mb-3 flex justify-between items-center gap-3">
+                        Do I need a referral?
+                        <span class="bg-forest/5 text-forest rounded-full p-2 material-symbols-outlined text-sm shrink-0 group-hover:bg-seafoam group-hover:text-white transition-colors">add</span>
+</h3>
+<p class="text-sm text-forest/60 leading-relaxed font-medium">In most cases, you do not need a doctor's referral to see a physiotherapist. We are primary care practitioners.</p>
+</div>
+<div class="bg-seafoam/10 border border-seafoam/20 p-5 sm:p-6 md:p-8 rounded-xl sm:rounded-[2rem]">
+<h3 class="font-bold text-base sm:text-lg md:text-xl text-forest mb-2 sm:mb-3 flex justify-between items-center gap-3">
+                        What should I wear?
+                        <span class="bg-seafoam text-white rounded-full p-2 material-symbols-outlined text-sm">remove</span>
+</h3>
+<p class="text-sm text-forest/80 leading-relaxed font-medium">Please wear comfortable, loose-fitting clothing that allows you to move freely and gives access to the area we are treating (e.g., shorts for knee injuries).</p>
+</div>
+<div class="group bg-white border border-forest/5 p-4 sm:p-5 md:p-6 hover:shadow-xl transition-all duration-300 cursor-pointer rounded-xl sm:rounded-[2rem]">
+<h3 class="font-bold text-base sm:text-lg md:text-xl text-forest mb-2 sm:mb-3 flex justify-between items-center gap-3">
+                        How long are sessions?
+                        <span class="bg-forest/5 text-forest rounded-full p-2 material-symbols-outlined text-sm shrink-0 group-hover:bg-seafoam group-hover:text-white transition-colors">add</span>
+</h3>
+<p class="text-sm text-forest/60 leading-relaxed font-medium">Initial assessments are typically 60 minutes. Follow-up treatments are usually 30-45 minutes.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-16 sm:py-20 relative overflow-hidden">
+<div class="mx-auto max-w-7xl px-4 sm:px-6">
+<div class="bg-forest p-6 sm:p-10 md:p-12 lg:p-24 text-center relative overflow-hidden shadow-2xl rounded-2xl sm:rounded-3xl md:rounded-[4rem]">
+<div class="absolute inset-0 opacity-20 bg-[url('https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?q=80&amp;w=1527&amp;auto=format&amp;fit=crop')] bg-cover bg-center"></div>
+<div class="relative z-10">
+<h2 class="text-3xl sm:text-4xl md:text-5xl lg:text-7xl font-serif italic text-white mb-5 sm:mb-8 tracking-tight">Ready to <span class="text-lime not-italic underline decoration-4 underline-offset-4 sm:underline-offset-8 decoration-lime">Bloom?</span></h2>
+<p class="text-base sm:text-lg md:text-xl text-white/80 font-medium mb-8 sm:mb-12 max-w-xl mx-auto leading-relaxed px-2">Join hundreds of patients who have transformed their lives and reclaimed their active lifestyles.</p>
+<div class="flex flex-col sm:flex-row gap-4 sm:gap-6 justify-center items-stretch sm:items-center">
+<button class="h-14 sm:h-16 px-8 sm:px-12 bg-seafoam text-white font-bold uppercase tracking-wider text-xs sm:text-sm w-full sm:min-w-[220px] hover:bg-white hover:text-forest transition-all rounded-full shadow-lg">
+                        Book Appointment
+                    </button>
+<button class="h-14 sm:h-16 px-8 sm:px-12 border border-white/30 text-white font-bold uppercase tracking-wider text-xs sm:text-sm w-full sm:min-w-[220px] hover:bg-white hover:text-forest transition-all rounded-full">
+                        Call Us Today
+                    </button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<footer class="bg-forest text-white pt-16 sm:pt-20 md:pt-24 pb-10 sm:pb-12 relative border-t border-white/5" id="contact">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 relative z-10">
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 sm:gap-10 md:gap-12 mb-14 sm:mb-20">
+<div class="sm:col-span-2 lg:col-span-1">
+<div class="flex items-center gap-2 mb-6 sm:mb-8">
+<div class="flex size-10 items-center justify-center border border-lime/30 rounded-full bg-white/5 text-lime">
+<span class="material-symbols-outlined text-lg">spa</span>
+</div>
+<span class="text-xl font-bold tracking-tight text-white font-sans uppercase">Vitality<span class="text-lime">Path</span></span>
+</div>
+<p class="text-white/60 text-sm leading-relaxed font-medium max-w-sm">
+                    Nurturing your path to recovery with science-backed care and a human touch.
+                </p>
+</div>
+<div>
+<h5 class="font-bold uppercase tracking-[0.2em] text-lime text-xs mb-4 sm:mb-8">Explore</h5>
+<ul class="space-y-3 sm:space-y-4 text-white/80 text-sm font-medium">
+<li><a class="hover:text-lime transition-colors" href="#">Our Team</a></li>
+<li><a class="hover:text-lime transition-colors" href="#">Treatments</a></li>
+<li><a class="hover:text-lime transition-colors" href="#">Classes</a></li>
+<li><a class="hover:text-lime transition-colors" href="#">Blog</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-bold uppercase tracking-[0.2em] text-lime text-xs mb-4 sm:mb-8">Clinic</h5>
+<ul class="space-y-3 sm:space-y-4 text-white/70 text-sm font-medium">
+<li class="flex items-start gap-3"><span class="material-symbols-outlined text-base sm:text-lg text-seafoam shrink-0">location_on</span> 123 Greenway Blvd, Suite 400</li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-base sm:text-lg text-seafoam shrink-0">call</span> (555) 123-4567</li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-base sm:text-lg text-seafoam shrink-0">mail</span> care@vitalitypath.com</li>
+</ul>
+</div>
+<div>
+<h5 class="font-bold uppercase tracking-[0.2em] text-lime text-xs mb-4 sm:mb-8">Hours</h5>
+<ul class="space-y-3 sm:space-y-4 text-white/70 text-sm font-medium">
+<li class="flex justify-between border-b border-white/5 pb-2"><span>Mon - Fri</span> <span class="text-white font-bold">7am - 7pm</span></li>
+<li class="flex justify-between border-b border-white/5 pb-2"><span>Saturday</span> <span class="text-white font-bold">9am - 2pm</span></li>
+<li class="flex justify-between"><span>Sunday</span> <span class="text-white/30">Closed</span></li>
+</ul>
+</div>
+</div>
+<div class="border-t border-white/5 pt-8 sm:pt-10 flex flex-col md:flex-row justify-between items-center text-[10px] text-white/40 gap-4 sm:gap-6 font-bold tracking-[0.2em] uppercase text-center md:text-left">
+<p>© 2024 VITALITY PATH. ALL RIGHTS RESERVED.</p>
+<div class="flex flex-wrap gap-4 sm:gap-8 justify-center md:justify-end">
+<a class="hover:text-white transition-colors" href="#">Privacy Policy</a>
+<a class="hover:text-white transition-colors" href="#">Terms of Service</a>
+</div>
+</div>
+</div>
+</footer>
+<script>
+(function() {
+    var toggle = document.getElementById('menu-toggle');
+    var menu = document.getElementById('mobile-menu');
+    var icon = document.getElementById('menu-icon');
+    if (toggle && menu && icon) {
+        toggle.addEventListener('click', function() {
+            var open = menu.classList.toggle('mobile-menu-open');
+            icon.textContent = open ? 'close' : 'menu';
+        });
+        menu.querySelectorAll('a').forEach(function(a) {
+            a.addEventListener('click', function() {
+                menu.classList.remove('mobile-menu-open');
+                icon.textContent = 'menu';
+            });
+        });
+    }
+})();
+</script>
+</body></html>
